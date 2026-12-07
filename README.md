@@ -1,5 +1,5 @@
 # figma-logo-craft And SVG!
-
+<img width="1280" height="640" alt="social-preview_1280x640" src="https://github.com/user-attachments/assets/db7fdf51-09fb-4288-95c2-6b309fa4b37e" />
 A Claude skill for crafting, critiquing and presenting logos: brand marks, wordmarks, monograms and app icons. It gives Claude a design workflow, rules for colour and typography, data-informed tech/SaaS conventions, a small-size and monochrome audit, and honest handoff notes for manual vector refinement.
 
 It was written for Figma, and works just as well for logos built as hand-written SVG code.
