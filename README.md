@@ -1,4 +1,4 @@
-# figma-logo-craft
+# figma-logo-craft And SVG!
 
 A Claude skill for crafting, critiquing and presenting logos: brand marks, wordmarks, monograms and app icons. It gives Claude a design workflow, rules for colour and typography, data-informed tech/SaaS conventions, a small-size and monochrome audit, and honest handoff notes for manual vector refinement.
 
